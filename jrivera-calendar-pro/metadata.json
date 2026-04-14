@@ -1,0 +1,10 @@
+{
+  "name": "JRivera Calendar Pro",
+  "description": "Asistente para procesos de compras públicas en Ecuador. Extrae cronogramas de imágenes o códigos y los sincroniza con tu calendario.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [],
+  "y7": [],
+  "Vp": []
+}
